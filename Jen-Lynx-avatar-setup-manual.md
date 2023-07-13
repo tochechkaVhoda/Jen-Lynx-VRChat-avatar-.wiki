@@ -1,5 +1,3 @@
-# Jen Lynx avatar setup manual
-
 **Please read this BEFORE you start installing the avatar:)**
 
 **0** Сheck you have installed: Creator Companion, Unity Hub, VRChat Currently Supported Unity Version.
