@@ -50,3 +50,9 @@ All avatar features(link)
 ### Files also contain:
 * photoshop file allTextureMaps.psd with texture maps, decomposed into layers 
 * (for Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are only previews, use the beautiful JenLynx.unitypackage to load into VRChat.
+
+### [Avatar setup manual](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-avatar-setup-manual)
+
+### [Avatar terms of use](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-terms-of-use)
+
+### I hope you will enjoy Jen Lynx avatar ^.^
