@@ -1,3 +1,5 @@
+**Please read this BEFORE you start to use the avatar:)**
+
 ### If you buy this avatar, you can:
 * use the avatar in VRChat as Private
 * use the avatar outside VRChat for any purpose that does not include the sale of the avatar or its parts 
