@@ -3,7 +3,7 @@
 ### Cute and sexy furry avatar fully prepared for import into VRChat.
 Avatar is designed for PC-only and suitable for use with or without full-body tracking.
 
-All avatar features(link)
+All avatar features in movie(link)
 
 ### Main avatar info:
 * original character
