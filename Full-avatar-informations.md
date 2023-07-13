@@ -47,6 +47,6 @@ All avatar features(link)
 * demo-scene JenLynxScene.unity 
 * and also a folder ReleaseBackground with a beautiful background that you can set before uploading the avatar to VRChat (see setup manual)
 
-Files also contain:
+### Files also contain:
 * photoshop file allTextureMaps.psd with texture maps, decomposed into layers 
 * (for Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are only previews, use the beautiful JenLynx.unitypackage to load into VRChat.
