@@ -1,3 +1,5 @@
+![JenLynxIcon](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/assets/139506447/f6330c64-4ca6-45b2-b69e-63ec42361198)
+
 **Please read this BEFORE you start to use the avatar:)**
 
 ### If you buy this avatar, you can:
