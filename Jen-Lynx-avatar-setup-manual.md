@@ -1,3 +1,5 @@
+![JenLynxIcon](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/assets/139506447/9d91b71f-a02b-46dd-a501-011dbb066a05)
+
 **Please read this BEFORE you start installing the avatar:)**
 
 **0** Сheck you have installed: Creator Companion, Unity Hub, VRChat Currently Supported Unity Version.
