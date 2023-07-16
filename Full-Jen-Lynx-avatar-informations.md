@@ -1,9 +1,13 @@
 # Jen Lynx (VRChat avatar)
 
+![JenLynxIcon](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/assets/139506447/62c69857-7d24-4bae-a80d-cc20ed965bab)
+
 ### Cute and sexy furry avatar fully prepared for import into VRChat.
 Avatar is designed for PC-only and suitable for use with or without full-body tracking.
 
-All avatar features in movie(link)
+### Instead of 1000 words
+* [video about avatar expressions](https://youtu.be/WxIb83RJ_9g)
+* [video about avatar dynamics](https://youtu.be/bvnVIiYfgPU)
 
 ### Main avatar info:
 * original character
@@ -12,7 +16,7 @@ All avatar features in movie(link)
 * Unity's default Humanoid rig
 * supports all Humanoid animations 
 * Full-body tracking
-* Eye-tracking + blinking
+* Eye-tracking and blinking
 * full Shape Keys based Visemes / Lip-sync
 * 4 original Facial Expressions (happy, angry, sad and horny) controlled from the Round menu
 * 8 standart Body Expressions controlled from the Round menu
@@ -47,9 +51,13 @@ All avatar features in movie(link)
 * demo-scene JenLynxScene.unity 
 * and also a folder ReleaseBackground with a beautiful background that you can set before uploading the avatar to VRChat (see setup manual)
 
+### Archive JenLynx3D contains:
+* avatar models JenLynx.blend and JenLynx.fbx
+* textures3D folder with 4 paks of textures in 4k and 2k resolution
+
 ### Files also contain:
 * photoshop file allTextureMaps.psd with texture maps, decomposed into layers 
-* (for Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are only previews, use the beautiful JenLynx.unitypackage to load into VRChat.
+* (for Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are previews, adapted for Sketchfab, do not use it.
 
 ### [Avatar setup manual](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-avatar-setup-manual)
 
