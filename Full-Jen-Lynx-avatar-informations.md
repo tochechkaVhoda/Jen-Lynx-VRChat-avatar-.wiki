@@ -29,19 +29,19 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 ***
 ### Avatar details:
 * **mesh** created in Blender (body and hair) and Marvelous Designer (cloth)
-* 12k polygons, 23k triangles
-* clean topology, clean unwrapped UV
-* 3 separate meshes (body, hair and cloth) for easy modifications
+>  12k polygons, 23k triangles
+> clean topology, clean unwrapped UV
+> 3 separate meshes (body, hair and cloth) for easy modifications
 * **textures** created in Substance Painter and finalized in Photoshop
-* 4 set of texture maps: Albedo, MetallicSmoothness, Emission (4k and 2k resolution)
+> 4 set of texture maps: Albedo, MetallicSmoothness, Emission (4k and 2k resolution)
 * 4 **materials** use Standard Unity Shader
 * avatar contains a **humanoid rig** with additional bones for dynamics
-* 82 bones 
-* 4 chains of bones for PhysBones
+> 82 bones 
+> 4 chains of bones for PhysBones
 * avatar has **Shape Keys**
-* 15 for full base Visemes / Lip-sync
-* 4 for Facial Expressions
-* 1 for blink
+> 15 for full base Visemes / Lip-sync
+> 4 for Facial Expressions
+> 1 for blink
 
 ***
 ### Files details:
