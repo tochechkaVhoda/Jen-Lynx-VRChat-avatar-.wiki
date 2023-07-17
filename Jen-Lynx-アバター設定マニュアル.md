@@ -1,5 +1,11 @@
 ![JenLynxIcon](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/assets/139506447/cc50850b-068f-4741-9969-f8e087d99ed9)
 
+***
+
+私たちは日本語を母国語としていません。全ての日本語の内容は翻訳によるものであり、その翻訳の正確性については最善を尽くしていますが、完全な正確性を保証するものでは
+
+***
+
 **アバターのインストールを開始する前に、このマニュアルをお読みください：)**
 
 **0** Creator Companion、Unity Hub、VRChat Currently Supported Unity Versionがインストールされていることを確認してください。
