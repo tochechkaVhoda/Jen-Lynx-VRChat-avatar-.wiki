@@ -48,7 +48,7 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 
 **Unitypackage JenLynx:**
 * avatar model JenLynx.fbx
-* Textures folder with 4 paks of textures in 4k and 2k resolution
+* Textures folder with 4 paks of textures adapted for Unity in 4k and 2k resolution
 * Materials folder with 4 materials
 * Expressions folder with Facial Animations and settings to include them in the Round menu
 * prefab JenLynx.prefab
@@ -57,7 +57,7 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 
 **Archive JenLynx3D:**
 * avatar models JenLynx.blend and JenLynx.fbx
-* textures3D folder with 4 paks of textures in 4k and 2k resolution
+* textures3D folder with 4 paks of textures adapted for Blender in 4k and 2k resolution
 
 **Additional files:**
 * photoshop file allTextureMaps.psd with texture maps, decomposed into layers 
