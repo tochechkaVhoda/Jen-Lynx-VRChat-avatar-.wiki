@@ -1,4 +1,4 @@
-# ジェン・オオヤマネコ (VRChat アバター)
+# Jen Lynx (VRChat アバター)
 
 ![JenLynxIcon](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/assets/139506447/a5b6722b-e3ed-436f-82e8-f1a302ea9e59)
 
