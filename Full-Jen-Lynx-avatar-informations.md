@@ -65,7 +65,10 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 
 ***
 ### [Avatar setup manual](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-avatar-setup-manual)
+Please read this BEFORE you start installing the avatar:)
 
 ### [Avatar terms of use](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-terms-of-use)
+Please read this BEFORE you start use the avatar:)
 
+***
 ### I hope you will enjoy Jen Lynx avatar ^.^
