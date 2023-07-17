@@ -78,10 +78,10 @@ Substance Painterで作成され、Photoshopで最終化されたテクスチャ
 
 ***
 
-### アバター設定マニュアル
+### [アバター設定マニュアル](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-%E3%82%A2%E3%83%90%E3%82%BF%E3%83%BC%E8%A8%AD%E5%AE%9A%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 アバターのインストールを開始する前に、これを読んでください：)
 
-### アバター使用条件
+### [アバター使用条件](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84)
 アバターの使用を開始する前に、これを読んでください：)
 
 ***
