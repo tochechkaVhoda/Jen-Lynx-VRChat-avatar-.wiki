@@ -26,6 +26,7 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 * has been tested with and without full-body tracking
 * completely ready for installation Unity package
 
+***
 ### Avatar details:
 * **mesh** created in Blender (body and hair) and Marvelous Designer (cloth)
 * 12k polygons, 23k triangles
@@ -42,7 +43,10 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 * 4 for Facial Expressions
 * 1 for blink
 
-### Unitypackage contains:
+***
+### Files details:
+
+**Unitypackage JenLynx:**
 * avatar model JenLynx.fbx
 * Textures folder with 4 paks of textures in 4k and 2k resolution
 * Materials folder with 4 materials
@@ -51,14 +55,15 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 * demo-scene JenLynxScene.unity 
 * and also a folder ReleaseBackground with a beautiful background that you can set before uploading the avatar to VRChat (see setup manual)
 
-### Archive JenLynx3D contains:
+**Archive JenLynx3D:**
 * avatar models JenLynx.blend and JenLynx.fbx
 * textures3D folder with 4 paks of textures in 4k and 2k resolution
 
-### Files also contain:
+**Additional files:**
 * photoshop file allTextureMaps.psd with texture maps, decomposed into layers 
-* (for Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are previews, adapted for Sketchfab, do not use it.
+* (Sketchfab only) files for Sketchfab preview: JenLynxSketchfabPreview.blend and folder texturesPreview. These files are previews, adapted for Sketchfab, do not use it.
 
+***
 ### [Avatar setup manual](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-avatar-setup-manual)
 
 ### [Avatar terms of use](https://github.com/tochechkaVhoda/Jen-Lynx-VRChat-avatar-/wiki/Jen-Lynx-terms-of-use)
