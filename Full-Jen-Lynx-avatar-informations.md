@@ -17,7 +17,7 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 * supports all Humanoid animations 
 * Full-body tracking
 * Eye-tracking and blinking
-* full Shape Keys based Visemes / Lip-sync
+* all base Visemes based Shape Keys / Lip-sync
 * 4 original Facial Expressions (happy, angry, sad and horny) controlled from the Round menu
 * 8 standart Body Expressions controlled from the Round menu
 * dynamics with PhysBones in hair, ears, tail and buttocks
