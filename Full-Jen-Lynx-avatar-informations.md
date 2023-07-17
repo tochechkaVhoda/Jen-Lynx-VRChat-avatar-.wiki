@@ -29,8 +29,10 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 ***
 ### Avatar details:
 * **mesh** created in Blender (body and hair) and Marvelous Designer (cloth)
->  12k polygons, 23k triangles
+> 12k polygons, 23k triangles
+
 > clean topology, clean unwrapped UV
+
 > 3 separate meshes (body, hair and cloth) for easy modifications
 * **textures** created in Substance Painter and finalized in Photoshop
 > 4 set of texture maps: Albedo, MetallicSmoothness, Emission (4k and 2k resolution)
@@ -40,7 +42,9 @@ Avatar is designed for PC-only and suitable for use with or without full-body tr
 > 4 chains of bones for PhysBones
 * avatar has **Shape Keys**
 > 15 for full base Visemes / Lip-sync
+
 > 4 for Facial Expressions
+
 > 1 for blink
 
 ***
